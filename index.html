@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generaciones de Consolas</title>
+    <link rel="stylesheet" href="css/styles.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+        <div class="header-content">
+            <h1>🎮 Generaciones de Consolas</h1>
+            <p class="subtitle">Un viaje interactivo desde los píxeles hasta el ray tracing</p>
+        </div>
+    </header>
+
+    <!-- ================= CARRUSEL ================= -->
+    <section class="carousel-section">
+        <div class="carousel-container">
+            <div class="carousel-track" id="carouselTrack">
+                <!-- Slide 1 -->
+                <div class="carousel-slide">
+                    <img src="img/gen1.jpg" alt="Primera Generación" class="slide-bg">
+                    <div class="slide-overlay">
+                        <h2>Primera Generación</h2>
+                        <span class="slide-years">1972 — 1983</span>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-slide">
+                    <img src="img/gen2.jpg" alt="Segunda Generación" class="slide-bg">
+                    <div class="slide-overlay">
+                        <h2>Segunda Generación</h2>
+                        <span class="slide-years">1976 — 1992</span>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="carousel-slide">
+                    <img src="img/gen3.jpg" alt="Tercera Generación" class="slide-bg">
+                    <div class="slide-overlay">
+                        <h2>Tercera Generación</h2>
+                        <span class="slide-years">1983 — 2003</span>
+                    </div>
+                </div>
+                <!-- Slide 4 -->
+                <div class="carousel-slide">
+                    <img src="img/gen4.jpg" alt="Cuarta Generación" class="slide-bg">
+                    <div class="slide-overlay">
+                        <h2>Cuarta Generación</h2>
+                        <span class="slide-years">1987 — 2004</span>
+                    </div>
+                </div>
+                <!-- Slide 5 -->
+                <div class="carousel-slide">
+                    <img src="img/gen5.jpg" alt="Quinta Generación" class="slide-bg">
+                    <div class="slide-overlay">
+                        <h2>Quinta Generación</h2>
+                        <span class="slide-years">1993 — 2006</span>
+                    </div>
+                </div>
+                <!-- Slide 6 -->
+                <div class="carousel-slide">
+                    <img src="img/gen6.jpg" alt="Actualidad" class="slide-bg">
+                    <div class="slide-overlay">
+                        <h2>Actualidad</h2>
+                        <span class="slide-years">2005 — Presente</span>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn prev" id="btnPrev" aria-label="Anterior">◀</button>
+            <button class="carousel-btn next" id="btnNext" aria-label="Siguiente">▶</button>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- ================= TARJETAS ================= -->
+    <main class="generations-section">
+        <h2 class="section-title">Explora cada generación</h2>
+        <div class="generations-grid">
+
+            <!-- Gen 1 -->
+            <article class="gen-card" data-gen="gen1">
+                <div class="gen-image-wrapper">
+                    <img src="img/card-gen1.jpg" alt="Primera Generación" class="gen-image">
+                </div>
+                <div class="gen-body">
+                    <span class="gen-badge">1972 — 1983</span>
+                    <h3>Primera Generación</h3>
+                    <p class="gen-text">
+                        Los pioneros de los videojuegos en casa. Consoles como la Magnavox Odyssey 
+                        y el icónico Pong de Atari marcaron el inicio de una revolución 
+                        cultural que transformaría el entretenimiento para siempre.
+                    </p>
+                    <button class="gen-btn">Ver más detalles →</button>
+                </div>
+            </article>
+
+            <!-- Gen 2 -->
+            <article class="gen-card" data-gen="gen2">
+                <div class="gen-image-wrapper">
+                    <img src="img/card-gen2.jpg" alt="Segunda Generación" class="gen-image">
+                </div>
+                <div class="gen-body">
+                    <span class="gen-badge">1976 — 1992</span>
+                    <h3>Segunda Generación</h3>
+                    <p class="gen-text">
+                        La era de los cartuchos intercambiables. El Atari 2600 dominó los hogares 
+                        y sentó las bases de la industria moderna, aunque el exceso de títulos 
+                        de baja calidad llevaría al crash de 1983.
+                    </p>
+                    <button class="gen-btn">Ver más detalles →</button>
+                </div>
+            </article>
+
+            <!-- Gen 3 -->
+            <article class="gen-card" data-gen="gen3">
+                <div class="gen-image-wrapper">
+                    <img src="img/card-gen3.jpg" alt="Tercera Generación" class="gen-image">
+                </div>
+                <div class="gen-body">
+                    <span class="gen-badge">1983 — 2003</span>
+                    <h3>Tercera Generación</h3>
+                    <p class="gen-text">
+                        Nintendo resucitó la industria con el NES. Surgieron franquicias legendarias 
+                        como Super Mario Bros., The Legend of Zelda y Metroid, estableciendo 
+                        estándares de calidad que perduran hasta hoy.
+                    </p>
+                    <button class="gen-btn">Ver más detalles →</button>
+                </div>
+            </article>
+
+            <!-- Gen 4 -->
+            <article class="gen-card" data-gen="gen4">
+                <div class="gen-image-wrapper">
+                    <img src="img/card-gen4.jpg" alt="Cuarta Generación" class="gen-image">
+                </div>
+                <div class="gen-body">
+                    <span class="gen-badge">1987 — 2004</span>
+                    <h3>Cuarta Generación</h3>
+                    <p class="gen-text">
+                        La guerra de las 16 bits. SNES y Mega Drive compitieron ferozmente 
+                        por el mercado, dando vida a algunos de los mejores juegos de la historia 
+                        y a la rivalidad más icónica: Mario vs. Sonic.
+                    </p>
+                    <button class="gen-btn">Ver más detalles →</button>
+                </div>
+            </article>
+
+            <!-- Gen 5 -->
+            <article class="gen-card" data-gen="gen5">
+                <div class="gen-image-wrapper">
+                    <img src="img/card-gen5.jpg" alt="Quinta Generación" class="gen-image">
+                </div>
+                <div class="gen-body">
+                    <span class="gen-badge">1993 — 2006</span>
+                    <h3>Quinta Generación</h3>
+                    <p class="gen-text">
+                        El salto al 3D poligonal. PlayStation revolucionó el mercado con CDs, 
+                        mientras Nintendo 64 innovó con el joystick analógico. Surgieron 
+                        géneros enteros que antes eran imposibles.
+                    </p>
+                    <button class="gen-btn">Ver más detalles →</button>
+                </div>
+            </article>
+
+            <!-- Gen 6 (Actualidad) -->
+            <article class="gen-card" data-gen="gen6">
+                <div class="gen-image-wrapper">
+                    <img src="img/card-gen6.jpg" alt="Actualidad" class="gen-image">
+                </div>
+                <div class="gen-body">
+                    <span class="gen-badge">2005 — Presente</span>
+                    <h3>Actualidad</h3>
+                    <p class="gen-text">
+                        La era del 4K, ray tracing y realidad virtual. PS5, Xbox Series X/S 
+                        y Nintendo Switch coexisten con el cloud gaming y los eSports. 
+                        Los videojuegos son ahora el entretenimiento más grande del planeta.
+                    </p>
+                    <button class="gen-btn">Ver más detalles →</button>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- ================= MODAL ================= -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content" role="dialog" aria-modal="true">
+            <button class="modal-close" id="modalClose" aria-label="Cerrar">✕</button>
+            <div class="modal-image-wrapper">
+                <img src="" alt="" class="modal-image" id="modalImage">
+            </div>
+            <div class="modal-body">
+                <span class="modal-badge" id="modalBadge"></span>
+                <h2 id="modalTitle"></h2>
+                <p class="modal-description" id="modalDescription"></p>
+                <div class="modal-details">
+                    <h4>Consolas destacadas:</h4>
+                    <ul id="modalConsoles"></ul>
+                    <h4>Juegos icónicos:</h4>
+                    <ul id="modalGames"></ul>
+                    <h4>Características clave:</h4>
+                    <ul id="modalFeatures"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <p>Proyecto Generaciones de Consolas · Estructura: css / js / img</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
